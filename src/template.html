@@ -5,5 +5,89 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Document</title>
     </head>
-    <body></body>
+    <body>
+        <div class="grid">
+            <header>
+                <div class="container">
+                    <div class="logo">
+                        <img src="./sun.svg" alt="sun" />
+                        <h2>WeatherWise</h2>
+                    </div>
+                    <form action="">
+                        <input
+                            type="text"
+                            name="city"
+                            id="city"
+                            placeholder="Search City"
+                            required
+                        />
+                    </form>
+                </div>
+            </header>
+            <main>
+                <div class="container">
+                    <div class="city">
+                        <h2>Sunnyvale</h2>
+                        <h4>Mostly Clear</h4>
+                    </div>
+                    <div class="cards">
+                        <div class="card">
+                            <h4>Temperature</h4>
+                            <h2>18°C</h2>
+                        </div>
+                        <div class="card">
+                            <h4>Humidity</h4>
+                            <h2>45%</h2>
+                        </div>
+                        <div class="card">
+                            <h4>Wind</h4>
+                            <h2>5 mph</h2>
+                        </div>
+                        <div class="card">
+                            <h4>UV Index</h4>
+                            <h2>High</h2>
+                        </div>
+                    </div>
+                    <div class="forecast">
+                        <h2>4-Day Forecast</h2>
+                        <div class="table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Day</th>
+                                        <th>Condition</th>
+                                        <th>High</th>
+                                        <th>Low</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Monday</td>
+                                        <td>Partly Cloudy</td>
+                                        <td>18°C</td>
+                                        <td>16°C</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </main>
+            <footer>
+                <h3>Made with love by vo1dy-labs</h3>
+            </footer>
+            <dialog open>
+                <div class="overlay">
+                    <div class="loader"></div>
+                    <div class="text">
+                        <h2>Fetching weather data...</h2>
+                        <h3>
+                            Please wait a moment while we gather the latest
+                            information.
+                        </h3>
+                    </div>
+                </div>
+            </dialog>
+        </div>
+    </body>
 </html>
