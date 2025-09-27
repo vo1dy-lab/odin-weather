@@ -17,7 +17,7 @@
                         <input
                             type="text"
                             name="city"
-                            id="city"
+                            id="city-input"
                             placeholder="Search City"
                             required
                         />
@@ -27,29 +27,29 @@
             <main>
                 <div class="container">
                     <div class="city">
-                        <h2>Sunnyvale</h2>
-                        <h4>Mostly Clear</h4>
+                        <h2 id="current-city"></h2>
+                        <h4 id="current-condition"></h4>
                     </div>
                     <div class="cards">
                         <div class="card">
                             <h4>Temperature</h4>
-                            <h2>18°C</h2>
+                            <h2><span id="current-temp"></span>°F</h2>
                         </div>
                         <div class="card">
                             <h4>Humidity</h4>
-                            <h2>45%</h2>
+                            <h2><span id="current-humidity"></span>%</h2>
                         </div>
                         <div class="card">
                             <h4>Wind</h4>
-                            <h2>5 mph</h2>
+                            <h2><span id="current-wind"></span> mph</h2>
                         </div>
                         <div class="card">
                             <h4>UV Index</h4>
-                            <h2>High</h2>
+                            <h2 id="current-uv"></h2>
                         </div>
                     </div>
                     <div class="forecast">
-                        <h2>4-Day Forecast</h2>
+                        <h2>5-Day Forecast</h2>
                         <div class="table">
                             <table>
                                 <thead>
@@ -60,14 +60,7 @@
                                         <th>Low</th>
                                     </tr>
                                 </thead>
-                                <tbody>
-                                    <tr>
-                                        <td>Monday</td>
-                                        <td>Partly Cloudy</td>
-                                        <td>18°C</td>
-                                        <td>16°C</td>
-                                    </tr>
-                                </tbody>
+                                <tbody id="forecast"></tbody>
                             </table>
                         </div>
                     </div>
@@ -76,7 +69,7 @@
             <footer>
                 <h3>Made with love by vo1dy-labs</h3>
             </footer>
-            <dialog open>
+            <dialog id="loader">
                 <div class="overlay">
                     <div class="loader"></div>
                     <div class="text">
